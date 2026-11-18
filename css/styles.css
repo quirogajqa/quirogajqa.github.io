@@ -65,12 +65,11 @@ nav a, .brand { display: inline-block; padding-block: .3rem; }
 .card { overflow: hidden; display: flex; flex-direction: column; }
 figure { margin: 0; }
 figure img { width: 100%; }
-.app-list-mobile figure img,
-.detail figure img[src$="parejas-locas-ronda.png"] {
+.app-list-mobile figure img {
   width: min(100%, 15rem);
   margin-inline: auto;
+  margin-block: 1rem;
 }
-.app-list-mobile figure img { margin-block: 1rem; }
 figcaption { padding: .45rem .85rem; background: #0d1728; color: var(--muted); font-size: .85rem; }
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 1.25rem; }
 .card-body .actions { margin-top: auto; }
@@ -84,12 +83,18 @@ figcaption { padding: .45rem .85rem; background: #0d1728; color: var(--muted); f
 .detail, .prose { max-width: 49rem; }
 .detail > section, .prose > section { margin-top: 2.5rem; }
 .detail figure { overflow: hidden; border-radius: .9rem; border: 1px solid var(--border); }
+.screenshot-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
 .notice { padding: 1rem 1.25rem; }
 .notice p:last-child { margin-bottom: 0; }
 .prose h1 { font-size: clamp(2.3rem, 6vw, 4rem); }
 .prose h2 { font-size: 1.35rem; }
 @media (max-width: 40rem) {
   .grid, .footer-links { grid-template-columns: 1fr; }
+  .screenshot-gallery { grid-template-columns: minmax(0, 16rem); justify-content: center; }
   .bar { gap: .2rem 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
