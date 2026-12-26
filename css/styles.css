@@ -84,9 +84,14 @@ figcaption { padding: .45rem .85rem; background: #0d1728; color: var(--muted); f
 .detail > section, .prose > section { margin-top: 2.5rem; }
 .detail figure { overflow: hidden; border-radius: .9rem; border: 1px solid var(--border); }
 .screenshot-gallery {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
+}
+.screenshot-gallery figure {
+  flex: 0 1 calc((100% - 2rem) / 3);
+  min-width: 0;
 }
 .notice { padding: 1rem 1.25rem; }
 .notice p:last-child { margin-bottom: 0; }
@@ -94,7 +99,7 @@ figcaption { padding: .45rem .85rem; background: #0d1728; color: var(--muted); f
 .prose h2 { font-size: 1.35rem; }
 @media (max-width: 40rem) {
   .grid, .footer-links { grid-template-columns: 1fr; }
-  .screenshot-gallery { grid-template-columns: minmax(0, 16rem); justify-content: center; }
+  .screenshot-gallery figure { flex-basis: min(100%, 16rem); }
   .bar { gap: .2rem 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
