@@ -27,6 +27,7 @@ li + li { margin-top: .4rem; }
 .bar, nav ul, .actions, .card-title { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .bar { justify-content: space-between; min-height: 4.5rem; padding-block: .65rem; }
 nav ul { list-style: none; padding: 0; margin: 0; }
+nav ul li { margin: 0; }
 nav a, .brand { display: inline-block; padding-block: .3rem; }
 .brand { color: var(--text); font-size: 1.25rem; font-weight: 800; text-decoration: none; }
 .brand span { color: var(--accent); }
